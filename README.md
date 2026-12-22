@@ -63,7 +63,7 @@ Each chapter has a **type** (chapter editor → Chapter type). Use **Chapter** f
 
 ## Site address, links and search engines
 
-The site doesn't store its own web address anywhere. It reads the address from the browser, so it works unchanged on any GitHub Pages address or repo name.
+The site doesn't store its own web address anywhere except the link-preview picture. It reads the address from the browser, so it works unchanged on any GitHub Pages address or repo name. The exception is two lines at the top of `index.html` (`og:image` and `twitter:image`). They hold the full address of `assets/og-image.png`, because WhatsApp, Facebook and X only show a preview picture from a full address. If the site ever moves, change those two lines.
 
 - Every novel and chapter has its own shareable link: add `?novel=song-of-clouds` or `?novel=song-of-clouds&ch=41` to the site address.
 - Search engines find the novels and chapters through the site's own links. `robots.txt` allows everything.
